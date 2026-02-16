@@ -1,0 +1,47 @@
+{
+  "name": "arabic-normalizer",
+  "version": "1.0.0",
+  "description": "A lightweight TypeScript library for normalizing Arabic text — removes diacritics, normalizes Alef variants, and more. Ideal for search engines, NLP pipelines, and data cleaning.",
+  "main": "./dist/index.js",
+  "module": "./dist/index.js",
+  "types": "./dist/index.d.ts",
+  "type": "module",
+  "exports": {
+    ".": {
+      "import": "./dist/index.js",
+      "types": "./dist/index.d.ts"
+    }
+  },
+  "files": [
+    "dist",
+    "README.md",
+    "LICENSE"
+  ],
+  "scripts": {
+    "build": "tsc",
+    "test": "vitest run",
+    "test:watch": "vitest",
+    "prepublishOnly": "npm run build"
+  },
+  "keywords": [
+    "arabic",
+    "normalize",
+    "normalizer",
+    "normalization",
+    "diacritics",
+    "tashkeel",
+    "harakat",
+    "text-processing",
+    "nlp",
+    "search",
+    "arabic-text",
+    "unicode"
+  ],
+  "author": "",
+  "license": "MIT",
+  "devDependencies": {
+    "@types/node": "^25.2.3",
+    "typescript": "^5.9.3",
+    "vitest": "^4.0.18"
+  }
+}
